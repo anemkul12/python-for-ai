@@ -1,1 +1,1 @@
-this read me file
+# This is my python for ai learning repository

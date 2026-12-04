@@ -67,7 +67,7 @@ print(f"\nGrand Total: {formatted_grand_total}")
 
 
 # This keeps running even if file doesn't exist
-# error handling in python
+# error handling in python0
 try:
     with open('output/sales_data.json', 'r') as f:
         content = f.read()
