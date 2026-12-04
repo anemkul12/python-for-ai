@@ -65,6 +65,9 @@ my_dog = Dog("Buddy")
 # Or with named argument
 my_dog2 = Dog(name="Max")
 
+my_dog3 = Dog(name="Rozer")
+
+
 # Dog can do animal things (inherited)
 print(my_dog.eat())    # Buddy is eating
 print(my_dog.sleep())  # Buddy is sleeping
@@ -73,3 +76,5 @@ print(my_dog.sleep())  # Buddy is sleeping
 print(my_dog.bark())   # Buddy says woof!
 
 print(my_dog2.bark()) # Max says woof
+
+print(my_dog3.bark()) # rozar bark
